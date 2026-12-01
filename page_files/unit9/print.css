@@ -17,3 +17,9 @@ body{
 #center{
     display: block;
 }
+a:after{
+    content: "( "attr(href)" )";
+}
+/* a:after{
+    content:
+} */
