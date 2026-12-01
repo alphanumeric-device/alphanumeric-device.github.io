@@ -1,0 +1,19 @@
+img{display: none;}
+
+body{
+    font-size: 1.25em;
+    color: black;
+    background-color: white;
+}
+#header{
+    display: block;
+}
+#nav{
+    display: none;
+}
+#sidebar{
+    display: none;
+}
+#center{
+    display: block;
+}
